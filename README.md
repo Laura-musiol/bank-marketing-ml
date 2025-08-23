@@ -23,8 +23,8 @@ Python, pandas, scikit-learn, matplotlib, seaborn
 
 ## 📂 Repository Structure
 - `README.md` – project overview
--  Jupyter Notebook with analysis
--  csv file with data 
+-  bank_marketing_analysis.ipynb - Jupyter Notebook with analysis
+-  bank-additional-full.csv - csv file with data 
   
 
 ## ✅ Conclusions
