@@ -23,8 +23,8 @@ Python, pandas, scikit-learn, matplotlib, seaborn
 
 ## 📂 Repository Structure
 - `README.md` – project overview
--  `notebooks/` – Jupyter Notebook with full analysis
--  `data_source/` - file with original data 
+-  Jupyter Notebook with analysis
+-  csv file with data 
   
 
 ## ✅ Conclusions
