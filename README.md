@@ -22,8 +22,10 @@ The data concerns a direct marketing campaign conducted by a Portuguese bank. Th
 Python, pandas, scikit-learn, matplotlib, seaborn
 
 ## 📂 Repository Structure
-- `notebooks/` – Jupyter Notebook with full analysis
 - `README.md` – project overview
+-  `notebooks/` – Jupyter Notebook with full analysis
+-  `data_source/` - file with original data 
+  
 
 ## ✅ Conclusions
 - Business-oriented approach: minimizing false negatives is crucial to avoid losing potential customers
