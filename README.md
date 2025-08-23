@@ -15,7 +15,7 @@ The data concerns a direct marketing campaign conducted by a Portuguese bank. Th
 
 ## 📈 Results
 - Applied stratified train-test split to handle class imbalance
-- Evaluated multiple classifiers, focusing on reducing false negatives
+- Evaluated multiple classifiers (KNN,logistic regression, SVM), focusing on reducing false negatives
 - Achieved solid predictive performance with business-driven evaluation metrics
 
 ## 🛠️ Tech Stack
