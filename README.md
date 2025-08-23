@@ -1,4 +1,3 @@
-# bank-marketing-ml
 # Bank Marketing Campaign Classification
 
 ## 📌 Project Overview
